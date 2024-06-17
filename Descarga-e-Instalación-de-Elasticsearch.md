@@ -38,22 +38,24 @@
 Ajustar las opciones de JVM:
 Modifica el archivo jvm.options ubicado en el directorio config de Elasticsearch para ajustar los límites de memoria. Por ejemplo, establece ambos valores en 1 GB:
 
-> > ```bash
-> > -Xms1g
-> > -Xmx1g
-> > ```
+```bash
+-Xms1g
+-Xmx1g
+```
 
 Configurar el Garbage Collector:
 Usa Garbage Collectors más eficientes, como G1GC. Asegúrate de que en jvm.options esté configurado correctamente:
 
-bash
-Copiar código
+```bash
 -XX:+UseG1GC
+```
+
 Reducir el Caché de Fragmentos:
 En el archivo elasticsearch.yml, puedes reducir el tamaño del caché de fragmentos:
 
-bash
-Copiar código
+```bash
 indices.queries.cache.size: 10%
+```
+
 Deshabilitar las características no necesarias:
 Si no necesitas ciertas funcionalidades, desactívalas para reducir el uso de memoria.
