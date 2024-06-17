@@ -70,4 +70,15 @@ Para aplicar los cambios después de modificar la configuración:
 ```bash
 sudo systemctl restart logstash
 ```
+## Ajustar Configuración de Logstash
+### Ajustes en jvm.options
+Configurar Tamaño del Heap de Java:
+Abre el archivo jvm.options (ubicado generalmente en /etc/logstash/ o en el directorio de instalación de Logstash).
+Ajusta los parámetros -Xms y -Xmx para definir el tamaño mínimo y máximo del heap de Java, respectivamente. Por ejemplo:
+sh
 
+```bash
+-Xms1g
+-Xmx1g
+```
+Esto asigna 1GB de RAM a Logstash. Ajusta según tus recursos disponibles.
