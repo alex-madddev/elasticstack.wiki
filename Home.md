@@ -7,3 +7,9 @@
 ## [Configuración de Elasticsearch para Kibana](https://github.com/alex-madddev/elasticstack/wiki/Configuraci%C3%B3n-de-Elasticsearch-para-Kibana)
 
 ## [Configuración de Kibana](https://github.com/alex-madddev/elasticstack/wiki/Configuraci%C3%B3n-de-Kibana)
+
+## [Instalación y Configuración de Logstash en Ubuntu](https://github.com/alex-madddev/elasticstack/wiki/Instalaci%C3%B3n-y-Configuraci%C3%B3n-de-Logstash-en-Ubuntu)
+
+## [Configuración de Beats](https://github.com/alex-madddev/elasticstack/wiki/Beats)
+
+
