@@ -4,7 +4,7 @@
     ./bin/kibana-setup --enrollment-token <TOKEN_GENERADO>
     ```
 
-Reemplaza `<TOKEN_GENERADO>` con el token que obtuviste en el [elasticsearch](https://github.com/alex-madddev/elasticstack/wiki/Configuraci%C3%B3n-de-Elasticsearch-para-Kibana.
+Reemplaza `<TOKEN_GENERADO>` con el token que obtuviste en el [elasticsearch](https://github.com/alex-madddev/elasticstack/wiki/Configuraci%C3%B3n-de-Elasticsearch-para-Kibana).
 
 2. Abrir kibana.yml
 
