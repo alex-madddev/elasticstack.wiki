@@ -29,52 +29,46 @@ Para instalar Metricbeat y Filebeat en Ubuntu, puedes seguir estos pasos. Ambos 
 
 6. **Configurar Filebeat:** Edita el archivo `/etc/filebeat/filebeat.yml` para configurar los módulos y salidas.
 
-6.1 **Configuración modo ENDPOINT:** 
+   6.1 **Configuración modo ENDPOINT:** 
 
-6.1.1 Se modifica el tipo de entrada, puerto, id, respuesta, url-target, logs:
+      6.1.1 Se modifica el tipo de entrada, puerto, id, respuesta, url-target, logs:
 
-    ```yaml
-    - type: http_endpoint
-      id: my-filestream-id
-      enabled: true
-      listen_address: 0.0.0.0
-      listen_port: 8000
-      url: "/"
-      response_code: 200
-      response_body: '{"status":"ok"}'
-      paths:
-        - /var/log/*.log
-    ```
+      ```yaml
+      - type: http_endpoint
+        id: my-filestream-id
+        enabled: true
+        listen_address: 0.0.0.0
+        listen_port: 8000
+        url: "/"
+        response_code: 200
+        response_body: '{"status":"ok"}'
+        paths:
+          - /var/log/*.log
+      ```
  
-6.1.2 Se comenta la salida por defecto a elasticsearch:
+      6.1.2 Se comenta la salida por defecto a elasticsearch:
     
-    ```bash
-    # ---------------------------- Elasticsearch Output ----------------------------
-    #output.elasticsearch:
-      # Array of hosts to connect to.
-      #hosts: ["localhost:9200"]
-    ```
+      ```bash
+      # ---------------------------- Elasticsearch Output ----------------------------
+      #output.elasticsearch:
+        # Array of hosts to connect to.
+        #hosts: ["localhost:9200"]
+      ```
     
-6.1.3 Se descomenta la salida por defecto a logstash (si la IP es diferente se modifica):
+      6.1.3 Se descomenta la salida por defecto a logstash (si la IP es diferente se modifica):
     
-    ```bash
-    # ------------------------------ Logstash Output -------------------------------
-    output.logstash:
-      # The Logstash hosts
-      hosts: ["localhost:5044"]
-    ```
+      ```bash
+      # ------------------------------ Logstash Output -------------------------------
+      output.logstash:
+        # The Logstash hosts
+        hosts: ["localhost:5044"]
+      ```
 
 7. **Reiniciar Filebeat para aplicar cambios:**
     
-    ```bash
-    sudo systemctl restart filebeat
-    ```
-
-7. **Reiniciar Filebeat para aplicar cambios:**
-    
-    ```bash
-    sudo systemctl restart filebeat
-    ```
+   ```bash
+   sudo systemctl restart filebeat
+   ```
 
 
 ## Instalación de Metricbeat
