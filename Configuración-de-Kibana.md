@@ -18,3 +18,8 @@ Reemplaza `<TOKEN_GENERADO>` con el token que obtuviste en el [elasticsearch](ht
     server.port: 5601
     server.host: "0.0.0.0"
     ```
+
+Para usos practicos se comenta la linea de host de elasticsearch, en caso de cambios constantes de ip:
+```bash
+#elasticsearch.hosts:
+```
