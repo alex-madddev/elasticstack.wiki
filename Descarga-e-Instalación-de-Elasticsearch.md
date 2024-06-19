@@ -34,7 +34,7 @@
     ./bin/elasticsearch
     ```
 
-## Reducir el Uso de Memoria RAM en Elasticsearch
+## Configuraciones especiales elasticsearch
 Ajustar las opciones de JVM:
 Modifica el archivo jvm.options ubicado en el directorio config de Elasticsearch para ajustar los límites de memoria. Por ejemplo, establece ambos valores en 1 GB:
   
