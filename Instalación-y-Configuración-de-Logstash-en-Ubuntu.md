@@ -77,7 +77,7 @@ input {
 filter {
   grok {
     match => { 
-      "message" => "\$\$%{DATA:identifier}%{NUMBER:length:int},%{NUMBER:imei},%{WORD:command},%{NUMBER:event_code:int},%{NUMBER:latitude:float},%{NUMBER:longitude:float},%{GREEDYDATA:date},%{GREEDYDATA:status},%{GREEDYDATA:satellites:int},%{GREEDYDATA:gsm_signal:int},%{GREEDYDATA:speed:int},%{GREEDYDATA:direction:int},%{GREEDYDATA:hdop:float},%{GREEDYDATA:altitude:int},%{GREEDYDATA:mileage:int},%{GREEDYDATA:runtime:int},%{GREEDYDATA:base_station_info},%{GREEDYDATA:io_status},%{GREEDYDATA:analog_input},%{GREEDYDATA:assisted_event},%{GREEDYDATA:custom_data},%{GREEDYDATA:protocol_version:int},%{GREEDYDATA:fuel_percentage},%{GREEDYDATA:temperature_values},%{GREEDYDATA:max_acceleration:int},%{GREEDYDATA:max_deceleration:int}\*%{GREEDYDATA:checksum}"
+      "message" => "<GROK-PATTERN>"
     }
   }
 }
