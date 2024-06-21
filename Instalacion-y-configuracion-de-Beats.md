@@ -38,7 +38,7 @@ Para instalar Metricbeat y Filebeat en Ubuntu, puedes seguir estos pasos. Ambos 
         id: my-filestream-id
         enabled: true
         listen_address: 0.0.0.0
-        listen_port: 8000
+        listen_port: <HTTTP-PORT>
         url: "/"
         response_code: 200
         response_body: '{"status":"ok"}'
@@ -71,11 +71,11 @@ Para instalar Metricbeat y Filebeat en Ubuntu, puedes seguir estos pasos. Ambos 
       ```yaml
       - type: udp
         enabled: true
-        host: "0.0.0.0:8001"
+        host: "0.0.0.0:<PORT-UDP>"
 
       - type: tcp
         enabled: true
-        host: "0.0.0.0:8000"
+        host: "0.0.0.0:<PORT-TCP>"
       ```
 
       6.2.2 Revisar punto 6.1.2 y 6.1.3
