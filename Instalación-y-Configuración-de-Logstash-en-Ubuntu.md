@@ -33,37 +33,61 @@ sudo systemctl status logstash
 ## Configuración de Input, Filter y Output en Logstash
 La configuración se realiza en el archivo `/etc/logstash/conf.d/logstash.conf`.
 
-### Ejemplo de configuración
+### Ejemplos de configuración
+
+Ejemplo para configuración de prueba basica:
 
 ```plaintext
 input {
-  file {
-    path => "/path/to/your/logfile.log"
-    start_position => "beginning"
+  beats {
+    port => 5044
   }
 }
 
 filter {
-  grok {
-    match => { "message" => "%{COMBINEDAPACHELOG}" }
-  }
-  date {
-    match => [ "timestamp" , "dd/MMM/yyyy:HH:mm:ss Z" ]
+  json {
+    source => "message"
   }
 }
 
 output {
   elasticsearch {
     hosts => ["localhost:9200"]
-    index => "logstash-%{+YYYY.MM.dd}"
+    index => "filebeat-%{+YYYY.MM.dd}"
   }
-  stdout { codec => rubydebug }
+  stdout {
+    codec => rubydebug
+  }
 }
 ```
 
 - **Input**: Define cómo y desde dónde Logstash recibe los datos. 
 - **Filter**: Define cómo transformar o filtrar los datos entrantes.
 - **Output**: Define dónde enviar los datos procesados.
+
+Ejemplo especifico:
+
+```plaintext
+input {
+  tcp {
+    port => 5044
+  }
+}
+
+filter {
+  grok {
+    match => { 
+      "message" => "\$\$%{DATA:identifier}%{NUMBER:length:int},%{NUMBER:imei},%{WORD:command},%{NUMBER:event_code:int},%{NUMBER:latitude:float},%{NUMBER:longitude:float},%{GREEDYDATA:date},%{GREEDYDATA:status},%{GREEDYDATA:satellites:int},%{GREEDYDATA:gsm_signal:int},%{GREEDYDATA:speed:int},%{GREEDYDATA:direction:int},%{GREEDYDATA:hdop:float},%{GREEDYDATA:altitude:int},%{GREEDYDATA:mileage:int},%{GREEDYDATA:runtime:int},%{GREEDYDATA:base_station_info},%{GREEDYDATA:io_status},%{GREEDYDATA:analog_input},%{GREEDYDATA:assisted_event},%{GREEDYDATA:custom_data},%{GREEDYDATA:protocol_version:int},%{GREEDYDATA:fuel_percentage},%{GREEDYDATA:temperature_values},%{GREEDYDATA:max_acceleration:int},%{GREEDYDATA:max_deceleration:int}\*%{GREEDYDATA:checksum}"
+    }
+  }
+}
+
+output {
+  stdout {
+    codec => rubydebug
+  }
+}
+```
 
 ## Reiniciar Logstash para aplicar cambios
 Para aplicar los cambios después de modificar la configuración:
