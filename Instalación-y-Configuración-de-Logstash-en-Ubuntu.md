@@ -106,3 +106,10 @@ sh
 -Xmx1g
 ```
 Esto asigna 1GB de RAM a Logstash. Ajusta según tus recursos disponibles.
+
+
+Verificar logs especificos:
+
+```bash
+sudo journalctl -u logstash --since "YYYY-MM-DD HH:mm"
+```
