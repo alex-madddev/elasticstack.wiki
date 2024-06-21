@@ -10,6 +10,6 @@
 
 ## [Instalación y Configuración de Logstash en Ubuntu](https://github.com/alex-madddev/elasticstack/wiki/Instalaci%C3%B3n-y-Configuraci%C3%B3n-de-Logstash-en-Ubuntu)
 
-## [Configuración de Beats](https://github.com/alex-madddev/elasticstack/wiki/Beats)
+## [Configuración de Beats](https://github.com/alex-madddev/elasticstack/wiki/Instalacion-y-configuracion-de-Beats)
 
 
