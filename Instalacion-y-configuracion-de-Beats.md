@@ -64,6 +64,22 @@ Para instalar Metricbeat y Filebeat en Ubuntu, puedes seguir estos pasos. Ambos 
         hosts: ["localhost:5044"]
       ```
 
+   6.2 **Configuración modo TCP y UDP:** 
+
+      6.2.1 Se modifica el tipo de entrada, puerto, id, respuesta, url-target, logs:
+
+      ```yaml
+      - type: udp
+        enabled: true
+        host: "0.0.0.0:8001"
+
+      - type: tcp
+        enabled: true
+        host: "0.0.0.0:8000"
+      ```
+
+      6.2.2 Revisar punto 6.1.2 y 6.1.3
+
 7. **Reiniciar Filebeat para aplicar cambios:**
     
    ```bash
