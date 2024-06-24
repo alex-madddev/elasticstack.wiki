@@ -44,9 +44,9 @@
 ### Revisar logs en tiempo real de logstash
 
  
-    sudo tail -f /var/log/logstash/logstash-plain.log
+    sudo journalctl -u logstash --since "YYYY-MM-DD HH:mm"
   
 
 ### Revisar logs en tiempo real de filebeat
 
-    sudo tail -f /var/log/filebeat/filebeat.log
+    sudo journalctl -u filebeat --since "YYYY-MM-DD HH:mm"
