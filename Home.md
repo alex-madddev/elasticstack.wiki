@@ -12,4 +12,6 @@
 
 ## [Configuración de Beats](https://github.com/alex-madddev/elasticstack/wiki/Instalacion-y-configuracion-de-Beats)
 
+## [Comandos regulares](https://github.com/alex-madddev/elasticstack/wiki/Comandos-utiles)
+
 
