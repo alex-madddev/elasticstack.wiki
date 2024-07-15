@@ -50,3 +50,11 @@
 ### Revisar logs en tiempo real de filebeat
 
     sudo journalctl -u filebeat --since "YYYY-MM-DD HH:mm"
+
+### Limpiar cache
+
+    sudo sync
+
+    sudo sysctl -w vm.drop_caches=3
+
+
