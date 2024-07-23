@@ -86,6 +86,16 @@ Para instalar Metricbeat y Filebeat en Ubuntu, puedes seguir estos pasos. Ambos 
    sudo systemctl restart filebeat
    ```
 
+Comandos necesarios y utiles para compilacion de filebeat 
+
+   ```bash
+   make
+   make clean
+   export GOARCH=amd64
+   export GOOS=linux
+   ```
+
+
 
 ## Instalación de Metricbeat
 
