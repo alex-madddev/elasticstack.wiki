@@ -79,5 +79,10 @@ Para ver los logs generados por los servicios, puedes utilizar `journalctl`:
 
 Para levantar manualmente tanto elasticsearch como kibana seria ejecutando sus bin en los siguientes path:
 
-/home/ubuntu/kibana-8.14.1/bin/kibana
-/home/ubuntu/elasticsearch-8.14.1/bin/elasticsearch
+```bash
+    /home/ubuntu/kibana-8.14.1/bin/kibana
+    ```
+```bash
+    /home/ubuntu/elasticsearch-8.14.1/bin/elasticsearch
+    ```
+
