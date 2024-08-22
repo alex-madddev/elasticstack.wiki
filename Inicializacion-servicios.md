@@ -81,8 +81,7 @@ Para levantar manualmente tanto elasticsearch como kibana seria ejecutando sus b
 
 ```bash
     /home/ubuntu/kibana-8.14.1/bin/kibana
-    ```
-```bash
+
     /home/ubuntu/elasticsearch-8.14.1/bin/elasticsearch
-    ```
+
 
