@@ -2,7 +2,7 @@
 
 ## Inicialización Automática con systemctl
 
-Para inicializar **Elasticsearch**, **Kibana**, y **Logstash** como servicios del sistema utilizando `systemctl`.
+Para inicializar **Elasticsearch**, **Kibana**, **Logstash** y **Filebeat** como servicios del sistema utilizando `systemctl`.
 
 ### Inicializar Servicios
 
