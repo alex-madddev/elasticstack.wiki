@@ -2,7 +2,7 @@
 
 ## Inicialización Automática con systemctl
 
-Para inicializar **Elasticsearch**, **Kibana**, y **Logstash** como servicios del sistema utilizando `systemctl`, primero necesitas asegurarte de que los servicios están correctamente configurados y habilitados.
+Para inicializar **Elasticsearch**, **Kibana**, y **Logstash** como servicios del sistema utilizando `systemctl`.
 
 ### Inicializar Servicios
 
@@ -25,8 +25,6 @@ Para inicializar **Elasticsearch**, **Kibana**, y **Logstash** como servicios de
     ```bash
     sudo systemctl restart filebeat
     ```
-
-
 
 ### Verificar el Estado de los Servicios
 
