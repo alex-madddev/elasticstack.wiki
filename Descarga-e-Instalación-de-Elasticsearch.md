@@ -67,4 +67,31 @@ xpack.security.enabled: false
 xpack.security.enrollment.enabled: false
 ```
 
+## Configurar para iniciar automaticamente mediante sistema:
 
+```bash
+sudo nano /etc/systemd/system/kibana.service
+```
+
+```
+[Unit]
+Description=Elasticsearch
+Documentation=https://www.elastic.co
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+ExecStart=/home/ubuntu/elasticsearch-8.15.0/bin/elasticsearch
+Restart=always
+User=ubuntu
+Group=ubuntu
+LimitNOFILE=65535
+LimitMEMLOCK=infinity
+TimeoutStopSec=0
+KillSignal=SIGTERM
+TimeoutStartSec=120
+SuccessExitStatus=143
+
+[Install]
+WantedBy=multi-user.target
+```
